@@ -1,7 +1,7 @@
 Foundation
 ====
 
-http://foundation.zurb.com/
+http://foundation.zurb.com
 
 Example Project
 ----

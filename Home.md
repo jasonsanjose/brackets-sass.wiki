@@ -2,7 +2,7 @@
 
 See [README.md](https://github.com/jasonsanjose/brackets-sass#preferences)
 
-# Compatibility with SASS Frameworks
+# Compatibility
 
 The brackets-sass extension uses the [libsass](https://github.com/sass/libsass) compiler under the hood. The current version of libsass doesn't support some newer features found in the Ruby-based `sass` compiler. For the latest info on libsass compatibility, see https://github.com/sass/libsass/wiki/The-LibSass-Compatibility-Plan.
 

@@ -6,7 +6,7 @@ http://foundation.zurb.com
 Example Project
 ----
 
-Offical libsass template project: https://github.com/zurb/foundation-libsass-template
+Official libsass template project: https://github.com/zurb/foundation-libsass-template
 
 1. Follow the quick start guide https://github.com/zurb/foundation-libsass-template#quickstart
 2. Open the project in Brackets File > Open Folder...

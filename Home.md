@@ -10,7 +10,4 @@ The brackets-sass extension uses the [libsass](https://github.com/sass/libsass) 
 
 * [Foundation](http://foundation.zurb.com/) - [Example project setup instructions](./Foundation) based on a project template from Zurb.
 * [Bourbon](http://bourbon.io) - [Example project](https://github.com/jasonsanjose/bourbon-example) from [Jason San Jose](http://github.com/jasonsanjose)
-
-## Unsupported Frameworks
-
 * [Compass](http://compass-style.org)
